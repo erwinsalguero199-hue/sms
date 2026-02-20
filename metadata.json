@@ -1,0 +1,5 @@
+{
+  "name": "SmsFluent",
+  "description": "A high-fidelity messaging application UI featuring a sidebar navigation, conversation list, and a fully interactive chat interface with smart reply capabilities powered by Gemini.",
+  "requestFramePermissions": []
+}
